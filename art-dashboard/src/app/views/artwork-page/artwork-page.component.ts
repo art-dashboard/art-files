@@ -1,6 +1,7 @@
 import { Component } from "@angular/core";
 import { ConfigService } from "../../services/config-service/config.service";
 import { environment } from "../../../environments/environment.dev";
+import { ChildConfigService } from "../../services/child-config/child-config.service";
 
 @Component({
   selector: "app-artwork-page",
@@ -13,16 +14,19 @@ export class ArtworkPageComponent {
   public artCollectionsContent: any;
   public collectionsPageContent: any;
   public artDashboardPageContent: any;
-  public artWorkContent: any = [];
+  public allPaths: any;
 
-  constructor(private configService: ConfigService) {
+  constructor(
+    private configService: ConfigService,
+    private childConfigService: ChildConfigService
+  ) {
     this.artCollectionsContent = configService.get("artCollections");
     this.collectionsPageContent =
       configService.get("websitePages").collectionsPage;
     this.artDashboardPageContent =
       configService.get("websitePages").artDashboardPage;
-    const allPaths = this.artCollectionsContent.map((c: any) => c.configPath);
-    console.log(allPaths);
+    this.allPaths = this.artCollectionsContent.map((c: any) => c.configPath);
+    console.log(this.allPaths);
     console.log(this.envUrl);
   }
 }

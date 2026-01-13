@@ -9,7 +9,8 @@ import { AboutPageComponent } from "./views/about-page/about-page.component";
 import { ArtworkPageComponent } from "./views/artwork-page/artwork-page.component";
 import { HttpClient, HttpClientModule } from "@angular/common/http";
 import { ConfigService } from "./services/config-service/config.service";
-import { ContactPageComponent } from './views/contact-page/contact-page.component';
+import { ContactPageComponent } from "./views/contact-page/contact-page.component";
+import { ArtPiecePageComponent } from './views/art-piece-page/art-piece-page.component';
 
 export function initializeApp(configService: ConfigService) {
   return () => configService.loadConfig();
@@ -23,6 +24,7 @@ export function initializeApp(configService: ConfigService) {
     AboutPageComponent,
     ArtworkPageComponent,
     ContactPageComponent,
+    ArtPiecePageComponent,
   ],
   imports: [BrowserModule, AppRoutingModule, HttpClientModule],
   providers: [
