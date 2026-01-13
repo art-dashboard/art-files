@@ -1,1 +1,120 @@
-<p>about-page works!</p>
+<div class="container-fluid bg-dark text-light py-5">
+  <!-- HERO -->
+  <div class="row justify-content-center text-center mb-5">
+    <div class="col-lg-10">
+      <h1 class="display-4 glow">{{ aboutMePageContent?.title }}</h1>
+      <p class="lead pink">{{ aboutMePageContent?.subtitle }}</p>
+      <p class="mt-4">{{ aboutMePageContent?.personalIntroduction }}</p>
+    </div>
+  </div>
+
+  <!-- WHY I CREATE -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10 glass-card p-4">
+      <h2 class="section-title">
+        {{ aboutMePageContent?.whyICreateSection?.title }}
+      </h2>
+      <p>{{ aboutMePageContent?.whyICreateSection?.content }}</p>
+    </div>
+  </div>
+
+  <!-- LITERATURE -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10 glass-card p-4">
+      <h2 class="section-title">
+        {{ aboutMePageContent?.literaryBackground?.title }}
+      </h2>
+      <p>{{ aboutMePageContent?.literaryBackground?.content }}</p>
+      <p class="soft highlight">
+        {{ aboutMePageContent?.literaryBackground?.academicHighlights }}
+      </p>
+    </div>
+  </div>
+
+  <!-- ANIME INFLUENCE -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10 glass-card p-4">
+      <h2 class="section-title">
+        {{ aboutMePageContent?.animeInfluence?.title }}
+      </h2>
+      <p>{{ aboutMePageContent?.animeInfluence?.content }}</p>
+      <p class="soft">
+        {{ aboutMePageContent?.animeInfluence?.favoriteThemes }}
+      </p>
+    </div>
+  </div>
+
+  <!-- CREATIVE PHILOSOPHY -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10">
+      <h2 class="section-title text-center mb-4">
+        {{ aboutMePageContent?.creativePhilosophy?.title }}
+      </h2>
+
+      <div class="row g-4">
+        <div
+          class="col-md-6 col-lg-4"
+          *ngFor="let p of aboutMePageContent?.creativePhilosophy?.principles"
+        >
+          <div class="glass-card p-3 h-100 hover-glow">
+            <h5 class="pink">{{ p.name }}</h5>
+            <p class="soft">{{ p.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PERSONAL DETAILS -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10 glass-card p-4">
+      <h2 class="section-title">
+        {{ aboutMePageContent?.personalDetails?.title }}
+      </h2>
+
+      <p>
+        <strong class="pink">
+          {{ aboutMePageContent?.personalDetails?.favoriteColor?.name }}
+        </strong>
+        — {{ aboutMePageContent?.personalDetails?.favoriteColor?.meaning }}
+      </p>
+
+      <p>
+        <strong class="pink">
+          {{ aboutMePageContent?.personalDetails?.favoriteAnimal?.name }}
+        </strong>
+        — {{ aboutMePageContent?.personalDetails?.favoriteAnimal?.meaning }}
+      </p>
+
+      <p><strong>Daily Routine:</strong></p>
+      <p>{{ aboutMePageContent?.personalDetails?.dailyRoutine }}</p>
+
+      <p><strong>Inspiration Sources:</strong></p>
+      <p>{{ aboutMePageContent?.personalDetails?.inspirationSources }}</p>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10">
+      <h2 class="section-title text-center mb-4">Key Highlights</h2>
+
+      <div class="row g-3">
+        <div class="col-md-6" *ngFor="let h of aboutMePageContent?.highlights">
+          <div class="glass-card p-3 hover-glow">
+            <p class="mb-0 soft">✨ {{ h }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CLOSING -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10 glass-card p-4 text-center">
+      <p class="highlight">
+        {{ aboutMePageContent?.closingThoughts }}
+      </p>
+    </div>
+  </div>
+</div>

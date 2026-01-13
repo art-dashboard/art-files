@@ -1,0 +1,17 @@
+.bg-dark {
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+}
+
+.text-pink {
+  color: #ff6fae;
+}
+
+.card {
+  border-radius: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(255, 111, 174, 0.25);
+}

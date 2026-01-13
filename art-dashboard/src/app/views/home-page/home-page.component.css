@@ -1,0 +1,75 @@
+body {
+  background: #0b0b0f;
+}
+
+.glow {
+  text-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+}
+
+.pink {
+  color: #ff6fb1;
+}
+
+.highlight {
+  color: #ffd1e8;
+  font-style: italic;
+}
+
+.soft {
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+.section-title {
+  color: #ff6fb1;
+  margin-bottom: 1rem;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.15);
+  transition: all 0.3s ease;
+}
+
+.hover-glow:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 0 35px rgba(255, 105, 180, 0.4);
+}
+
+/* TIMELINE */
+.timeline {
+  position: relative;
+  padding-left: 30px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(#ff6fb1, transparent);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.timeline-item .dot {
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 16px;
+  height: 16px;
+  background: #ff6fb1;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #ff6fb1;
+}
+
+.timeline-item .content {
+  margin-left: 40px;
+}

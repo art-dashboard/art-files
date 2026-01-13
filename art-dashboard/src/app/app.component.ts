@@ -1,11 +1,15 @@
-import { Component } from '@angular/core';
+import { Component } from "@angular/core";
+import { ConfigService } from "./services/config-service/config.service";
 
 @Component({
-  selector: 'app-root',
-  templateUrl: './app.component.html',
+  selector: "app-root",
+  templateUrl: "./app.component.html",
   standalone: false,
-  styleUrl: './app.component.css'
+  styleUrl: "./app.component.css",
 })
 export class AppComponent {
-  title = 'art-dashboard';
+  constructor(private configService: ConfigService) {
+    this.configService.loadConfig();
+  }
+  title = "art-dashboard";
 }

@@ -1,0 +1,86 @@
+<div class="container-fluid bg-dark text-light py-5">
+  <!-- HERO -->
+  <div class="row justify-content-center text-center mb-5">
+    <div class="col-lg-10">
+      <h1 class="display-4 glow">{{ contactPageContent?.title }}</h1>
+      <p class="lead pink">{{ contactPageContent?.subtitle }}</p>
+      <p class="mt-4">{{ contactPageContent?.welcomeMessage }}</p>
+    </div>
+  </div>
+
+  <!-- REASONS TO CONNECT -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10">
+      <h2 class="section-title text-center mb-4">Why Reach Out?</h2>
+
+      <div class="row g-4">
+        <div
+          class="col-md-6 col-lg-4"
+          *ngFor="let r of contactPageContent?.reasonsToConnect"
+        >
+          <div class="glass-card p-3 h-100 hover-glow">
+            <h5 class="pink">{{ r.title }}</h5>
+            <p class="soft">{{ r.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESPONSE COMMITMENT -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10 glass-card p-4 text-center">
+      <h2 class="section-title">My Promise to You</h2>
+      <p class="highlight">
+        {{ contactPageContent?.responseCommitment }}
+      </p>
+    </div>
+  </div>
+
+  <!-- SOCIAL PHILOSOPHY -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10 glass-card p-4 text-center">
+      <h2 class="section-title">Let’s Stay Connected</h2>
+      <p>{{ contactPageContent?.socialMediaPhilosophy }}</p>
+    </div>
+  </div>
+
+  <!-- DIRECT SOCIAL LINKS -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-10 text-center">
+      <div class="glass-card p-4 hover-glow">
+        <h4 class="pink mb-3">Connect with me</h4>
+
+        <!-- INSTAGRAM -->
+        <a
+          href="https://www.instagram.com/swati_banderwal"
+          target="_blank"
+          class="social-link"
+        >
+          <i class="bi bi-instagram"></i>
+          {{ "@swati_banderwal" }}
+        </a>
+
+        <!-- You can add more later -->
+        <!--
+        <a href="https://www.linkedin.com/in/username" class="social-link">
+          <i class="bi bi-linkedin"></i> LinkedIn
+        </a>
+        -->
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10 text-center">
+      <div class="glass-card p-4 hover-glow">
+        <h4 class="pink">Your message matters 💌</h4>
+        <p class="soft mt-2">
+          Whether it’s collaboration, creativity, or just conversation — I’d
+          love to hear from you.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

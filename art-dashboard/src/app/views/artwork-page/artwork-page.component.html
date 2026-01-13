@@ -1,1 +1,140 @@
-<p>artwork-page works!</p>
+<div class="container-fluid bg-dark text-light py-5">
+  <!-- ================= ART DASHBOARD ================= -->
+  <section class="container mb-5">
+    <h1 class="fw-bold text-center text-pink">
+      {{ artDashboardPageContent?.title }}
+    </h1>
+    <h5 class="text-center text-muted mb-4">
+      {{ artDashboardPageContent?.subtitle }}
+    </h5>
+
+    <p class="lead text-center">
+      {{ artDashboardPageContent?.introduction }}
+    </p>
+
+    <p class="text-center">
+      {{ artDashboardPageContent?.howToExplore }}
+    </p>
+
+    <!-- Features -->
+    <div class="row mt-5">
+      <div
+        class="col-md-6 col-lg-4 mb-4"
+        *ngFor="let f of artDashboardPageContent?.dashboardFeatures"
+      >
+        <div class="card bg-secondary h-100 shadow">
+          <div class="card-body">
+            <h5 class="card-title text-pink">{{ f.name }}</h5>
+            <p class="card-text">{{ f.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collection Organization -->
+    <div class="mt-5">
+      <h3 class="text-pink">
+        {{ artDashboardPageContent?.collectionOrganization?.title }}
+      </h3>
+      <p>{{ artDashboardPageContent?.collectionOrganization?.explanation }}</p>
+      <p class="fst-italic">
+        {{ artDashboardPageContent?.collectionOrganization?.namingConvention }}
+      </p>
+    </div>
+
+    <!-- Quality Commitment -->
+    <div class="mt-4">
+      <h3 class="text-pink">
+        {{ artDashboardPageContent?.qualityCommitment?.title }}
+      </h3>
+      <p>{{ artDashboardPageContent?.qualityCommitment?.statement }}</p>
+    </div>
+
+    <!-- Future -->
+    <p class="mt-4 fw-semibold text-center">
+      {{ artDashboardPageContent?.futureCollections }}
+    </p>
+  </section>
+
+  <hr class="border-light" />
+
+  <!-- ================= COLLECTIONS PAGE ================= -->
+  <section class="container mb-5">
+    <h1 class="fw-bold text-center text-pink">
+      {{ collectionsPageContent?.title }}
+    </h1>
+    <h5 class="text-center text-muted mb-4">
+      {{ collectionsPageContent?.subtitle }}
+    </h5>
+
+    <p class="lead text-center">
+      {{ collectionsPageContent?.introduction }}
+    </p>
+
+    <!-- Explore By Emotion -->
+    <div class="mt-5">
+      <h3 class="text-pink text-center">
+        {{ collectionsPageContent?.exploreByEmotion?.title }}
+      </h3>
+
+      <div class="row mt-4">
+        <div
+          class="col-md-6 col-lg-3 mb-4"
+          *ngFor="let c of collectionsPageContent?.exploreByEmotion?.categories"
+        >
+          <div class="card bg-secondary h-100 shadow">
+            <div class="card-body">
+              <h5 class="text-pink">{{ c.emotion }}</h5>
+              <p>{{ c.description }}</p>
+
+              <div class="small text-muted">
+                <strong>Collections:</strong>
+                <div *ngFor="let l of c.linkedCollections">• {{ l }}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="mt-4 text-center fst-italic">
+      {{ collectionsPageContent?.collectionPreviews }}
+    </p>
+  </section>
+
+  <hr class="border-light" />
+
+  <!-- ================= ART COLLECTIONS ================= -->
+  <section class="container">
+    <h1 class="fw-bold text-center text-pink mb-5">Featured Art Collections</h1>
+
+    <div
+      class="card bg-secondary shadow mb-5"
+      *ngFor="let col of artCollectionsContent"
+    >
+      <div class="card-body">
+        <h2 class="text-pink">{{ col.collectionName }}</h2>
+        <h6 class="text-muted">{{ col.theme }}</h6>
+
+        <p class="mt-3">
+          <strong>Emotional Core:</strong> {{ col.emotionalCore }}
+        </p>
+        <p>{{ col.detailedDescription }}</p>
+
+        <h5 class="text-pink mt-4">Why This Anime</h5>
+        <p>{{ col.whyThisAnime }}</p>
+
+        <h5 class="text-pink mt-4">Artistic Approach</h5>
+        <p>{{ col.artisticApproach }}</p>
+
+        <h5 class="text-pink mt-4">Featured Artworks</h5>
+        <p>{{ col.featuredArtworks }}</p>
+
+        <h5 class="text-pink mt-4">Personal Connection</h5>
+        <p>{{ col.personalConnection }}</p>
+
+        <p class="mt-3 small text-muted">Config Path: {{ col.configPath }}</p>
+      </div>
+    </div>
+  </section>
+</div>

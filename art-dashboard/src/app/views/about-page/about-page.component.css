@@ -1,0 +1,35 @@
+.glow {
+  text-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+}
+
+.pink {
+  color: #ff6fb1;
+}
+
+.highlight {
+  color: #ffd1e8;
+  font-style: italic;
+}
+
+.soft {
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+.section-title {
+  color: #ff6fb1;
+  margin-bottom: 1rem;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.15);
+  transition: all 0.3s ease;
+}
+
+.hover-glow:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 0 35px rgba(255, 105, 180, 0.4);
+}
