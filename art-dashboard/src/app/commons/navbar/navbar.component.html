@@ -1,8 +1,42 @@
-<ul>
-  <li>
-    <a class="active" routerLink="/home" routerLinkActive="active">Home</a>
-  </li>
-  <li><a routerLink="/about" routerLinkActive="active">About Me</a></li>
-  <li><a routerLink="/contact" routerLinkActive="active">Contact</a></li>
-  <li><a routerLink="/art-work" routerLinkActive="active">Dashboard</a></li>
-</ul>
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold" routerLink="/home">Swati.</a>
+
+    <!-- Toggler -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNav"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+      <ul class="navbar-nav gap-lg-4 text-center">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/home" routerLinkActive="active"
+            >Home</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about" routerLinkActive="active"
+            >About Me</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact" routerLinkActive="active"
+            >Contact</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/art-work" routerLinkActive="active"
+            >Dashboard</a
+          >
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

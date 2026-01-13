@@ -1,77 +1,232 @@
-/* ===== Background ===== */
-.dashboard-wrapper {
-  background: radial-gradient(circle at top, #1b1b2f, #0a0a12);
-  min-height: 100vh;
+/* ========== BASE ========== */
+.art-portal {
+  background: #05050a;
+  color: #f5f5f7;
+  font-family: "Inter", system-ui, sans-serif;
 }
 
-/* ===== Text ===== */
-.neon-text {
-  color: #ff79c6;
-  text-shadow: 0 0 8px rgba(255, 121, 198, 0.6);
+/* ========== HERO ========== */
+.hero-section {
+  position: relative;
+  padding: 7rem 0 6rem;
+  background: linear-gradient(135deg, #0b0b1a, #120b24);
+  overflow: hidden;
 }
 
-.highlight-text {
-  color: #ffd1e8;
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at top,
+    rgba(255, 121, 198, 0.15),
+    transparent 60%
+  );
 }
 
-.max-w {
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+.hero-subtitle {
+  color: #ff9ad5;
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.hero-intro {
   max-width: 900px;
-  margin: auto;
+  margin: 2rem auto 0;
+  font-size: 1.1rem;
+  color: #e6e6eb;
+  line-height: 1.8;
 }
 
-/* ===== Glass cards ===== */
-.glass-card {
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(10px);
-  border-radius: 16px;
-  padding: 1.5rem;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  transition: all 0.3s ease;
+/* ========== SECTIONS ========== */
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #fff;
 }
 
-.glass-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(255, 121, 198, 0.2);
+.section-subtitle {
+  color: #ff9ad5;
 }
 
-/* ===== Section blocks ===== */
-.glass-section {
-  background: rgba(255, 255, 255, 0.05);
-  border-left: 4px solid #ff79c6;
-  padding: 1.5rem;
-  border-radius: 12px;
+.section-lead {
+  max-width: 900px;
+  margin: 1.5rem auto 3rem;
+  font-size: 1.05rem;
+  color: #d0d0da;
+  line-height: 1.7;
 }
 
-/* ===== Collection cards ===== */
-.collection-card {
-  background: linear-gradient(145deg, #16162b, #0c0c18);
-  border-radius: 20px;
-  padding: 2px;
+.center {
+  text-align: center;
 }
 
-.collection-body {
-  background: rgba(255, 255, 255, 0.04);
-  border-radius: 18px;
+/* ========== FEATURES ========== */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.8rem;
+}
+
+.feature-card {
+  background: linear-gradient(160deg, #0e0e1f, #090915);
   padding: 2rem;
-  transition: all 0.4s ease;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.35s ease;
 }
 
-.collection-card:hover .collection-body {
-  box-shadow: 0 0 40px rgba(255, 121, 198, 0.25);
-  transform: scale(1.01);
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(255, 121, 198, 0.25);
 }
 
-/* ===== Button ===== */
-.btn-outline-pink {
-  color: #ff79c6;
-  border: 1px solid #ff79c6;
+.feature-card h4 {
+  color: #ff9ad5;
+  margin-bottom: 0.6rem;
+}
+
+.feature-card p {
+  color: #e2e2ea;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* ========== PHILOSOPHY ========== */
+.philosophy-section {
+  background: #0a0a16;
+  padding: 5rem 0;
+}
+
+.philosophy-card {
+  background: linear-gradient(160deg, #121225, #090915);
+  padding: 2.5rem;
+  border-radius: 22px;
+  margin-bottom: 2rem;
+  border-left: 5px solid #ff79c6;
+}
+
+.philosophy-card h3 {
+  color: #fff;
+}
+
+.philosophy-card p {
+  color: #e0e0ea;
+  line-height: 1.7;
+}
+
+.philosophy-card .italic {
+  color: #ffb7df;
+  font-style: italic;
+}
+
+/* ========== FUTURE ========== */
+.future-section {
+  background: linear-gradient(135deg, #120b24, #0b0b1a);
+  padding: 3rem 1rem;
+  text-align: center;
+  font-weight: 600;
+  color: #ffd3eb;
+}
+
+/* ========== EMOTIONS ========== */
+.emotion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.6rem;
+}
+
+.emotion-card {
+  background: #0c0c18;
+  padding: 1.8rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.emotion-card h4 {
+  color: #ff9ad5;
+}
+
+.emotion-card p {
+  color: #e4e4ef;
+  font-size: 0.95rem;
+}
+
+.emotion-card .linked span {
+  display: inline-block;
+  background: rgba(255, 121, 198, 0.15);
+  color: #ffd3eb;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  margin: 4px 4px 0 0;
+}
+
+/* ========== SHOWCASE ========== */
+.showcase-card {
+  background: linear-gradient(145deg, #0c0c18, #070711);
+  border-radius: 26px;
+  margin-bottom: 4rem;
+  padding: 2.5rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.showcase-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.showcase-header h2 {
+  color: #fff;
+  font-size: 1.9rem;
+}
+
+.showcase-header .theme {
+  color: #ff9ad5;
+}
+
+.cta-btn {
+  background: linear-gradient(135deg, #ff79c6, #ff4fa3);
+  color: #05050a;
+  padding: 10px 22px;
   border-radius: 30px;
-  padding: 6px 18px;
+  font-weight: 700;
+  text-decoration: none;
   transition: all 0.3s ease;
 }
 
-.btn-outline-pink:hover {
-  background: #ff79c6;
-  color: #0a0a12;
-  box-shadow: 0 0 15px rgba(255, 121, 198, 0.7);
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(255, 121, 198, 0.6);
+}
+
+.showcase-body p {
+  color: #e6e6f0;
+  line-height: 1.75;
+}
+
+.showcase-body h4 {
+  margin-top: 1.8rem;
+  color: #ffd3eb;
+}
+
+.config-path {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  color: #999;
+  text-align: right;
 }

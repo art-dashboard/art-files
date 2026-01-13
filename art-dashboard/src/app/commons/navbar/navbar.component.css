@@ -1,49 +1,29 @@
-/* ===== NAVBAR ONLY ===== */
-ul {
-  list-style: none;
-  margin: 0;
-  padding: 16px 40px;
-
-  display: flex;
-  align-items: center;
-  gap: 36px;
-
-  width: 100%;
-  box-sizing: border-box;
-
-  /* REAL DARK THEME */
+.custom-navbar {
   background: #050509;
   border-bottom: 1px solid #12121a;
-
-  /* no sticky / fixed → no content hiding */
-  position: relative;
-  z-index: 10;
 }
 
-/* ===== LINKS ===== */
-ul li a {
-  text-decoration: none;
-  color: #b6b6c8;
-
-  font-size: 15px;
+/* Links */
+.custom-navbar .nav-link {
+  color: #c7c7da;
+  font-size: 14.5px;
   font-weight: 500;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
 
-  padding: 10px 16px;
+  padding: 8px 14px;
   border-radius: 10px;
 
   transition: all 0.25s ease;
 }
 
-/* ===== HOVER ===== */
-ul li a:hover {
-  color: #ffffff;
+.custom-navbar .nav-link:hover {
+  color: #fff;
   background: rgba(120, 120, 255, 0.12);
 }
 
-/* ===== ACTIVE ROUTE ===== */
-ul li a.active {
-  color: #ffffff;
+/* Active route */
+.custom-navbar .nav-link.active {
+  color: #fff;
   background: linear-gradient(135deg, #c305b3, #b009c6);
-  box-shadow: 0 0 14px rgba(110, 110, 255, 0.7);
+  box-shadow: 0 0 14px rgba(110, 110, 255, 0.6);
 }

@@ -1,0 +1,141 @@
+<div class="art-portal">
+  <!-- ================= HERO ================= -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container text-center hero-content">
+      <h1 class="hero-title">{{ artDashboardPageContent?.title }}</h1>
+      <p class="hero-subtitle">{{ artDashboardPageContent?.subtitle }}</p>
+
+      <p class="hero-intro">
+        {{ artDashboardPageContent?.introduction }}
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= HOW TO EXPLORE ================= -->
+  <section class="explore-section container">
+    <h2 class="section-title">How to Explore</h2>
+    <p class="section-lead">
+      {{ artDashboardPageContent?.howToExplore }}
+    </p>
+
+    <div class="features-grid">
+      <div
+        class="feature-card"
+        *ngFor="let f of artDashboardPageContent?.dashboardFeatures"
+      >
+        <h4>{{ f.name }}</h4>
+        <p>{{ f.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COLLECTION PHILOSOPHY ================= -->
+  <section class="philosophy-section">
+    <div class="container">
+      <div class="philosophy-card">
+        <h3>{{ artDashboardPageContent?.collectionOrganization?.title }}</h3>
+        <p>
+          {{ artDashboardPageContent?.collectionOrganization?.explanation }}
+        </p>
+        <p class="italic">
+          {{
+            artDashboardPageContent?.collectionOrganization?.namingConvention
+          }}
+        </p>
+      </div>
+
+      <div class="philosophy-card">
+        <h3>{{ artDashboardPageContent?.qualityCommitment?.title }}</h3>
+        <p>{{ artDashboardPageContent?.qualityCommitment?.statement }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FUTURE ================= -->
+  <section class="future-section">
+    <p>{{ artDashboardPageContent?.futureCollections }}</p>
+  </section>
+
+  <!-- ================= COLLECTIONS INTRO ================= -->
+  <section class="collections-hero container">
+    <h1 class="section-title">
+      {{ collectionsPageContent?.title }}
+    </h1>
+    <p class="section-subtitle">
+      {{ collectionsPageContent?.subtitle }}
+    </p>
+    <p class="section-lead">
+      {{ collectionsPageContent?.introduction }}
+    </p>
+  </section>
+
+  <!-- ================= EMOTION FILTER ================= -->
+  <section class="emotion-section container">
+    <h2 class="section-title">
+      {{ collectionsPageContent?.exploreByEmotion?.title }}
+    </h2>
+
+    <div class="emotion-grid">
+      <div
+        class="emotion-card"
+        *ngFor="let c of collectionsPageContent?.exploreByEmotion?.categories"
+      >
+        <h4>{{ c.emotion }}</h4>
+        <p>{{ c.description }}</p>
+
+        <div class="linked">
+          <span *ngFor="let l of c.linkedCollections">
+            {{ l }}
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <p class="collection-preview-note">
+      {{ collectionsPageContent?.collectionPreviews }}
+    </p>
+  </section>
+
+  <!-- ================= MAIN COLLECTION SHOWCASE ================= -->
+  <section class="main-collections container">
+    <h1 class="section-title center">Featured Art Collections</h1>
+
+    <div
+      class="showcase-card"
+      *ngFor="let col of artCollectionsContent; let i = index"
+    >
+      <div class="showcase-header">
+        <div>
+          <h2>{{ col.collectionName }}</h2>
+          <p class="theme">{{ col.theme }}</p>
+        </div>
+
+        <a class="cta-btn" [routerLink]="['/art-work', slugsLink[i]]">
+          Enter Collection
+        </a>
+      </div>
+
+      <div class="showcase-body">
+        <p><strong>Emotional Core:</strong> {{ col.emotionalCore }}</p>
+        <p>{{ col.detailedDescription }}</p>
+
+        <h4>Why This Anime</h4>
+        <p>{{ col.whyThisAnime }}</p>
+
+        <h4>Artistic Approach</h4>
+        <p>{{ col.artisticApproach }}</p>
+
+        <h4>Featured Artworks</h4>
+        <p>{{ col.featuredArtworks }}</p>
+
+        <h4>Personal Connection</h4>
+        <p>{{ col.personalConnection }}</p>
+      </div>
+
+      <div class="config-path">
+        {{ col.configPath }}
+      </div>
+    </div>
+  </section>
+</div>

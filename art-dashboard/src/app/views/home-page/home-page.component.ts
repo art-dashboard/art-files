@@ -18,7 +18,6 @@ export class HomePageComponent {
     this.homePageContent = this.configService.get("websitePages")["homePage"];
     console.log(this.artistProfile, "atrist profile");
     console.log(this.artisticJourney, "atristic Journey");
-    debugger;
     console.log(this.homePageContent, "home page content");
   }
 }
