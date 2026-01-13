@@ -1,7 +1,7 @@
 import { Component, OnInit } from "@angular/core";
 import { ActivatedRoute } from "@angular/router";
 import { ChildConfigService } from "../../services/child-config/child-config.service";
-import { environment } from "../../../environments/environment.dev";
+import { environment } from "../../../environments/environment";
 
 @Component({
   selector: "app-art-piece-page",
